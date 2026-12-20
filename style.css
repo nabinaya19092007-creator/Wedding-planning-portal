@@ -1,0 +1,18 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:#FDF6F0;color:#444}
+nav{background:#fff;padding:15px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;box-shadow:0 2px 10px #0001}
+nav b{color:#E85D7A;font-size:26px}
+nav a{color:#444;text-decoration:none;margin:5px 8px}
+section{padding:50px 5%}
+.hero{text-align:center;padding:90px 5%;background:linear-gradient(#FDF6F0,#ffe4ea)}
+h1{font-size:48px;color:#D4A574}
+h2{color:#E85D7A;margin-bottom:20px;text-align:center}
+button{background:#E85D7A;color:#fff;border:0;padding:11px 22px;border-radius:25px;cursor:pointer;margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;padding:25px;border-radius:15px;box-shadow:0 3px 12px #0001;text-align:center}
+input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.box{max-width:600px;margin:auto;background:#fff;padding:25px;border-radius:15px}
+.progress{height:18px;background:#eee;border-radius:20px;overflow:hidden}
+.progress div{height:100%;width:65%;background:#D4A574}
+li{margin:10px 0;list-style:none}
+footer{background:#333;color:#fff;text-align:center;padding:25px}
